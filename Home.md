@@ -4,7 +4,7 @@
 
 ## Содержание
 
-[Глоссарий]()
+[Глоссарий](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-AllakovHydyr/wiki/%D0%93%D0%BB%D0%BE%D1%81%D1%81%D0%B0%D1%80%D0%B8%D0%B9)
 
 
 
